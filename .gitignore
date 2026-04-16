@@ -21,6 +21,7 @@ wheels/
 .env
 logs/
 *.log
-project.md
-commands.md
-README.md
+venv/
+
+# Docs (uncomment to ignore)
+# project.md
